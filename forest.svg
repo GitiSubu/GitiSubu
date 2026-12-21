@@ -388,7 +388,9 @@ text{font:14px system-ui,sans-serif;fill:#c1d5b4}
 <g clip-path="url(#frame)">
 <rect width="1060" height="304" fill="#18382f"/>
 <rect width="1060" height="105" fill="url(#sky)"/>
-<circle cx="712" cy="45" r="62" fill="url(#glow)"/><circle cx="712" cy="45" r="23" fill="#fff0bb"/>
+<g transform="translate(712 45)">
+  <circle r="62" fill="url(#glow)"/><circle r="23" fill="#fff0bb"/>
+</g>
 <path fill="#839d84" d="M0 15L180 53 300 27 490 76 575 50 706 79 842 30 1060 53V105H0Z"/>
 <path fill="#648675" d="M0 52L144 31 291 74 401 56 611 96 808 70 966 23 1060 39V105H0Z"/>
 <path d="M458 30q7-1 10 5q3-6 10-5M490 22q5-1 8 4q2-5 8-4M510 40q5-1 8 4q2-5 8-4" fill="none" stroke="#426656" stroke-width="2"/>
