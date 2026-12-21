@@ -1,0 +1,34 @@
+name: Refresh contribution forest
+on:
+  schedule:
+    - cron: '23 0,6,12,18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/forest.mjs', '.github/workflows/forest.yml']
+
+permissions:
+  contents: write
+concurrency: contribution-forest
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: forest
+          path: output
+      - run: node .github/forest.mjs output/forest.svg
+      - name: Publish changed artwork
+        working-directory: output
+        run: |
+          git add forest.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public contribution calendar'
+          git push origin HEAD:forest

@@ -6,6 +6,8 @@ I study cybersecurity at Parul University and build software under the name [Kai
 
 I’m learning reverse engineering. One question I keep coming back to is what happens between a mouse click and the first frame of a character’s movement in a game.
 
+![Contribution forest — daily activity grows from left to right. Brighter leaves mean more contributions.](https://raw.githubusercontent.com/GitiSubu/GitiSubu/forest/forest.svg)
+
 ## Selected projects
 
 **[LabDraft](https://labdraft.in/)** helps students turn the aim of an experiment into a lab write-up. They can review the code, edit the draft and export a full manual as a PDF or Word document. [See the screenshots](https://github.com/KaizunLabs/LabDraft-showcase)
