@@ -25,10 +25,11 @@ jobs:
           ref: forest
           path: output
       - run: node .github/forest.mjs output/forest.svg
+      - run: node .github/forest.mjs output/kaizun.svg KaizunLabs
       - name: Publish changed artwork
         working-directory: output
         run: |
-          git add forest.svg
+          git add forest.svg kaizun.svg
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public contribution calendar'
           git push origin HEAD:forest

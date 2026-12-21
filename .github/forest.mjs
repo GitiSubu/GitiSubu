@@ -1,7 +1,9 @@
 import { writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
-const response = await fetch('https://github.com/users/GitiSubu/contributions', {
+const [, , output, account = 'GitiSubu'] = process.argv;
+assert(['GitiSubu', 'KaizunLabs'].includes(account), 'Unknown profile');
+const response = await fetch(`https://github.com/users/${account}/contributions`, {
   signal: AbortSignal.timeout(30000),
 });
 if (!response.ok) throw new Error(`GitHub calendar returned ${response.status}`);
@@ -47,7 +49,8 @@ for (const [i, { date, level }] of days.entries()) {
 }
 
 // Fixed scenery keeps consecutive renders identical when the activity is unchanged.
-let seed = 181;
+const studio = account === 'KaizunLabs';
+let seed = studio ? 321 : 181;
 function random() {
   seed = seed * 16807 % 2147483647;
   return seed / 2147483647;
@@ -83,7 +86,7 @@ const drifting = Array.from({length:13}, (_,i) => {
 }).join('');
 const legend = colors.map((color,i)=>`<use href="#${i ? 'bud' : 'tile'}" fill="${color}" x="${745+i*20}" y="276"/>`).join('');
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 304" width="1060" height="304" role="img" aria-labelledby="title desc">
-<title id="title">Contribution forest · GitiSubu</title>
+<title id="title">Contribution forest · ${account}</title>
 <desc id="desc">Daily GitHub activity from ${days[0].date} to ${days.at(-1).date}. Each column is a week beginning Sunday. Brighter leaves indicate more contributions.</desc>
 <style>
 text{font:14px system-ui,sans-serif;fill:#c1d5b4}
@@ -96,7 +99,7 @@ ${growth.join('\n')}
 @media(prefers-reduced-motion:reduce){.day,.fall,.calendar{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7c9c8b"/><stop offset="1" stop-color="#ffe3a2"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="${studio ? '#577988' : '#7c9c8b'}"/><stop offset="1" stop-color="${studio ? '#c2dbce' : '#ffe3a2'}"/></linearGradient>
 <radialGradient id="glow"><stop stop-color="#fff1a3"/><stop offset="1" stop-color="#ffd571" stop-opacity="0"/></radialGradient>
 <path id="pine" d="M0-100l-11 32h5l-12 24h8l-14 24h9L-28 0h56L15-20h9L10-44h8L6-68h5Z"/>
 <path id="leaf" d="M0 0Q8-12 24-3Q16 12 0 0" />
@@ -107,7 +110,9 @@ ${growth.join('\n')}
 <g clip-path="url(#frame)">
 <rect width="1060" height="304" fill="#18382f"/>
 <rect width="1060" height="105" fill="url(#sky)"/>
-<circle cx="712" cy="45" r="62" fill="url(#glow)"/><circle cx="712" cy="45" r="23" fill="#fff0bb"/>
+<g transform="translate(${studio ? 320 : 712} 45)">
+  <circle r="62" fill="url(#glow)"/><circle r="23" fill="${studio ? '#edf4dd' : '#fff0bb'}"/>
+</g>
 <path fill="#839d84" d="M0 15L180 53 300 27 490 76 575 50 706 79 842 30 1060 53V105H0Z"/>
 <path fill="#648675" d="M0 52L144 31 291 74 401 56 611 96 808 70 966 23 1060 39V105H0Z"/>
 <path d="M458 30q7-1 10 5q3-6 10-5M490 22q5-1 8 4q2-5 8-4M510 40q5-1 8 4q2-5 8-4" fill="none" stroke="#426656" stroke-width="2"/>
@@ -119,4 +124,4 @@ ${labels.join('')}
 <text x="698" y="281">Less</text>${legend}<text x="842" y="281">More</text>
 ${edges}${drifting}
 </g></svg>`;
-await writeFile(process.argv[2], svg);
+await writeFile(output, svg);
