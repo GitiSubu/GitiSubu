@@ -1,6 +1,4 @@
-![A hillside cabin overlooking a misty valley](assets/hills.png)
-
-# Subhankar Barik
+# ![Subhankar Barik](assets/hills.png)
 
 I study cybersecurity at Parul University and build software under the name [Kaizun Labs](https://kaizunlabs.co.in/).
 
