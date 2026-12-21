@@ -1,4 +1,4 @@
-# ![Subhankar Barik](assets/sunset.png)
+# ![Subhankar Barik](assets/mist.png)
 
 I study cybersecurity at Parul University and build software under the name [Kaizun Labs](https://kaizunlabs.co.in/).
 
