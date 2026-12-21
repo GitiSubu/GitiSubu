@@ -1,5 +1,7 @@
 # ![Subhankar Barik](assets/mist.png)
 
+[Portfolio](https://gitisubu.github.io/) · [LinkedIn](https://www.linkedin.com/in/subhankar-barik-720a953a5/) · [X](https://x.com/subhankarbarik_)
+
 I study cybersecurity at Parul University and build software under the name [Kaizun Labs](https://kaizunlabs.co.in/).
 
 I’m learning reverse engineering. One question I keep coming back to is what happens between a mouse click and the first frame of a character’s movement in a game.
@@ -24,5 +26,3 @@ I’m learning reverse engineering. One question I keep coming back to is what h
 - **Sideby Arcade** is a browser prototype for playing short multiplayer games in private rooms.
 
 </details>
-
-X · `@subhankarbarik_`
