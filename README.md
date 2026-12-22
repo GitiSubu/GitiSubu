@@ -1,4 +1,4 @@
-# ![Subhankar Barik](assets/mist.png)
+# ![Subhankar Barik](assets/valley.svg)
 
 [Portfolio](https://gitisubu.github.io/) · [LinkedIn](https://www.linkedin.com/in/subhankar-barik-720a953a5/) · [X](https://x.com/subhankarbarik_)
 
