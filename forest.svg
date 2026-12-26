@@ -771,7 +771,7 @@ text{font:14px system-ui,sans-serif;fill:#c1d5b4}
 <g transform="translate(972 189)"><g class="day" style="animation-name:day367"><use href="#tile" fill="#345348"/></g></g>
 <g transform="translate(972 206)"><g class="day" style="animation-name:day368"><use href="#tile" fill="#345348"/></g></g>
 <g transform="translate(972 223)"><g class="day" style="animation-name:day369"><use href="#tile" fill="#345348"/></g></g>
-<g transform="translate(972 240)"><g class="day" style="animation-name:day370"><use href="#tile" fill="#345348"/></g></g></g>
+<g transform="translate(972 240)"><g class="day" style="animation-name:day370"><circle r="15" fill="url(#glow)"/><use href="#bud" fill="#a8ce70"/></g></g></g>
 <text x="210" y="281" style="font-weight:600;letter-spacing:2px">CONTRIBUTIONS</text>
 <text x="371" y="281">2025-12-21 — 2026-12-26</text>
 <text x="698" y="281">Less</text><use href="#tile" fill="#345348" x="745" y="276"/><use href="#bud" fill="#78a965" x="765" y="276"/><use href="#bud" fill="#a8ce70" x="785" y="276"/><use href="#bud" fill="#dbdf79" x="805" y="276"/><use href="#bud" fill="#ffdf89" x="825" y="276"/><text x="842" y="281">More</text>
