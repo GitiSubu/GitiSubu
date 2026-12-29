@@ -756,14 +756,14 @@ text{font:14px system-ui,sans-serif;fill:#c1d5b4}
 <g transform="translate(938 240)"><g class="day" style="animation-name:day356"><use href="#tile" fill="#345348"/></g></g>
 <g transform="translate(955 138)"><g class="day" style="animation-name:day357"><use href="#tile" fill="#345348"/></g></g>
 <g transform="translate(955 155)"><g class="day" style="animation-name:day358"><circle r="15" fill="url(#glow)"/><use href="#bud" fill="#ffdf89"/></g></g>
-<g transform="translate(955 172)"><g class="day" style="animation-name:day359"><circle r="15" fill="url(#glow)"/><use href="#bud" fill="#ffdf89"/></g></g>
+<g transform="translate(955 172)"><g class="day" style="animation-name:day359"><circle r="15" fill="url(#glow)"/><use href="#bud" fill="#dbdf79"/></g></g>
 <g transform="translate(955 189)"><g class="day" style="animation-name:day360"><use href="#tile" fill="#345348"/></g></g>
 <g transform="translate(955 206)"><g class="day" style="animation-name:day361"><use href="#tile" fill="#345348"/></g></g>
 <g transform="translate(955 223)"><g class="day" style="animation-name:day362"><use href="#tile" fill="#345348"/></g></g>
-<g transform="translate(955 240)"><g class="day" style="animation-name:day363"><circle r="15" fill="url(#glow)"/><use href="#bud" fill="#ffdf89"/></g></g>
+<g transform="translate(955 240)"><g class="day" style="animation-name:day363"><circle r="15" fill="url(#glow)"/><use href="#bud" fill="#dbdf79"/></g></g>
 <g transform="translate(972 138)"><g class="day" style="animation-name:day364"><use href="#tile" fill="#345348"/></g></g>
 <g transform="translate(972 155)"><g class="day" style="animation-name:day365"><use href="#tile" fill="#345348"/></g></g>
-<g transform="translate(972 172)"><g class="day" style="animation-name:day366"><use href="#tile" fill="#345348"/></g></g></g>
+<g transform="translate(972 172)"><g class="day" style="animation-name:day366"><circle r="15" fill="url(#glow)"/><use href="#bud" fill="#ffdf89"/></g></g></g>
 <text x="210" y="281" style="font-weight:600;letter-spacing:2px">CONTRIBUTIONS</text>
 <text x="371" y="281">2025-12-28 — 2026-12-29</text>
 <text x="698" y="281">Less</text><use href="#tile" fill="#345348" x="745" y="276"/><use href="#bud" fill="#78a965" x="765" y="276"/><use href="#bud" fill="#a8ce70" x="785" y="276"/><use href="#bud" fill="#dbdf79" x="805" y="276"/><use href="#bud" fill="#ffdf89" x="825" y="276"/><text x="842" y="281">More</text>
